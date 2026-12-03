@@ -1,6 +1,6 @@
 # Experiment 7: PL/SQL – Variables, Control Structures and Loops
-## Name : Prabhakaran P
-## Reg No : 212224040236
+## Name : THRISHANTH E
+## Reg No : 21224230291
 ## AIM
 To write and execute simple PL/SQL programs using variables, loops, and conditional statements.
 
